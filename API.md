@@ -1,0 +1,1 @@
+[Api 명세서](https://shared-agate-4b7.notion.site/F3MS-API-1be5774bd9d04a379bd1dbca4011fd28?pvs=4)
